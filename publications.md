@@ -57,6 +57,10 @@ generation sequencing." Microbial Genomics 8(3).
 
 ### Seattle Children's Research Institute
 
+Weston T. Powell, Lindsay. V. Clark, and Jason S. Debley (2027)
+"In vivo circadian gene expression in pediatric asthma."
+Thorax (in press)
+
 Katelyn Burleigh, Neerja Katiyar, Lindsay V. Clark, Kelly Stratton, Kobe Ikegami,
 Michael Jensen, Camille Keenan, Bobbie-Jo Webb-Robertson, Gang Huang, Scott N. Furlan,
 Colleen Annesley, Rebecca A. Gardner, and Heather H. Gustafson (2026) "A dysfunctional
